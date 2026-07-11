@@ -1,0 +1,63 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>Enterprise Executive Dashboard</title><link rel="stylesheet" href="assets/css/styles.css"></head>
+<body><div class="shell">
+<aside class="sidebar">
+ <div>
+  <div class="brand"><div class="logo"><img src="assets/smart-maternity-logo.png" alt="Smart Maternity Hospital logo"></div><h1>SMART<br>MATERNITY<br>HOSPITAL</h1></div>
+  <div class="tagline">Enterprise analytics and decision support</div>
+ </div>
+ <nav><a class="nav-link active" href="index.html"><svg viewBox="0 0 24 24"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/><path d="M9 20v-6h6v6"/></svg>Executive Overview</a><a class="nav-link" href="capacity.html"><svg viewBox="0 0 24 24"><path d="M4 19V8h16v11"/><path d="M7 8V5h10v3M4 14h16"/></svg>Capacity & Activity</a><a class="nav-link " href="workforce.html"><svg viewBox="0 0 24 24"><circle cx="8" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-4 2-6 5-6s5 2 5 6M13 20c.2-3 1.8-4.5 4-4.5S21 17 21 20"/></svg>Workforce & People</a><a class="nav-link " href="operations.html"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 9h8M8 13h8M8 17h5"/></svg>Operations</a><a class="nav-link " href="finance.html"><svg viewBox="0 0 24 24"><path d="M4 7h16v12H4z"/><path d="M7 7V5h10v2M8 12h8M8 16h5"/></svg>Finance & Procurement</a><a class="nav-link " href="customer.html"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H8l-4 4V5Z"/></svg>Consumer Experience</a><a class="nav-link " href="governance.html"><svg viewBox="0 0 24 24"><path d="M12 3 4 7v3h16V7l-8-4Z"/><path d="M6 10v7M10 10v7M14 10v7M18 10v7M3 20h18"/></svg>Governance & Compliance</a><a class="nav-link " href="security.html"><svg viewBox="0 0 24 24"><path d="M12 3 5 6v5c0 5 3 8 7 10 4-2 7-5 7-10V6l-7-3Z"/><path d="m9 12 2 2 4-5"/></svg>Security & Safety</a><a class="nav-link" href="integration.html"><svg viewBox="0 0 24 24"><path d="M4 7h6v6H4zM14 11h6v6h-6z"/><path d="M10 10h4M7 13v4h7"/></svg>Enterprise Integration</a></nav>
+ <div class="sidebar-note"><strong>Demonstration prototype</strong><small>Fictional non-clinical enterprise data for academic use only.</small></div>
+</aside><main>
+<section class="executive-banner">
+  <div class="executive-profile">
+    <img class="executive-photo" src="assets/executive-profile.jpg" alt="Chief Operating Officer profile photograph">
+    <div>
+      <h2>Welcome, Emma Walsh</h2>
+      <p>Chief Operating Officer — Smart Maternity Hospital</p>
+    </div>
+  </div>
+  <div class="executive-meta">
+    <span class="executive-chip">Staff No. SMH-COO-1047</span>
+    <span class="executive-chip">Role-based executive view</span>
+    <span class="executive-chip">Last updated: 12:52</span>
+  </div>
+</section>
+<header class="header"><div><h2>Enterprise Executive Dashboard</h2><p>Your personalised overview of operational performance, workforce, capacity, finance, governance and safety.</p></div><div class="controls"><select id="period"><option value="today">Today</option><option value="week">This week</option><option value="month">This month</option></select><span class="chip active">Live prototype</span></div></header>
+<section class="summary-strip">
+<div class="summary-item"><span>Overall status</span><strong class="statusline"><i class="dot green"></i>Operational</strong></div>
+<div class="summary-item"><span>Workforce</span><strong class="statusline"><i class="dot green"></i>Covered</strong></div>
+<div class="summary-item"><span>Procurement alerts</span><strong class="statusline"><i class="dot amber"></i>2 active</strong></div>
+<div class="summary-item"><span>Consumer portal</span><strong class="statusline"><i class="dot green"></i>Healthy</strong></div>
+<div class="summary-item"><span>Governance</span><strong class="statusline"><i class="dot green"></i>Compliant</strong></div>
+<div class="summary-item"><span>Cybersecurity</span><strong class="statusline"><i class="dot green"></i>Secure</strong></div>
+</section>
+
+
+<section class="grid">
+<a href="capacity.html" class="card metric-card"><h3>Total Births</h3><div class="metric" id="births">14</div><div class="sub">Birth activity today</div><div class="trend neutral">● Live activity</div></a>
+<a href="capacity.html" class="card metric-card"><h3>Bed Capacity</h3><div class="metric" id="beds">91%</div><div class="sub">Maternity and postnatal occupancy</div><div class="trend warn">● Above preferred threshold</div></a>
+<a href="customer.html" class="card metric-card"><h3>C-Section Rate</h3><div class="metric" id="csection">28%</div><div class="sub">Current reporting period</div><div class="trend neutral">● Within expected range</div></a>
+<a href="capacity.html" class="card metric-card"><h3>Neonatal Dependency</h3><div class="metric" id="neonatal">83%</div><div class="sub">Cot occupancy</div><div class="trend up">● Stable</div></a>
+<a href="capacity.html" class="card metric-card"><h3>Breastfeeding Initiation</h3><div class="metric" id="feeding">87%</div><div class="sub">Initiated before discharge</div><div class="trend up">▲ Above target</div></a>
+<a href="capacity.html" class="card metric-card"><h3>Average Length of Stay</h3><div class="metric" id="stay">2.8</div><div class="sub">Days</div><div class="trend up">▼ Improving</div></a>
+<a href="workforce.html" class="card metric-card"><h3>Skill-Mix Compliance</h3><div class="metric" id="skillmix">96%</div><div class="sub">Required workforce mix achieved</div><div class="trend up">● Compliant</div></a>
+<a href="capacity.html" class="card metric-card"><h3>Theatre Utilisation</h3><div class="metric" id="theatre">76%</div><div class="sub">Obstetric theatre capacity</div><div class="trend neutral">● Within target</div></a>
+<a href="customer.html" class="card metric-card"><h3>Readmission Rate</h3><div class="metric" id="readmit">2.1%</div><div class="sub">30-day readmissions</div><div class="trend up">▼ Improving</div></a>
+
+<a href="integration.html" class="card metric-card"><h3>Integration Availability</h3><div class="metric" id="availability">99.9%</div><div class="sub">Enterprise integration platform</div><div class="trend up">● All core interfaces healthy</div></a><article class="panel wide"><h3>Enterprise Performance Trend</h3><div class="chart">
+<div class="bar" style="height:78%"><em>96%</em><span>Workforce</span></div>
+<div class="bar" style="height:72%"><em>91%</em><span>Capacity</span></div>
+<div class="bar" style="height:68%"><em>88%</em><span>Finance</span></div>
+<div class="bar" style="height:82%"><em>96%</em><span>Experience</span></div>
+<div class="bar" style="height:76%"><em>93%</em><span>Governance</span></div>
+<div class="bar" style="height:85%"><em>99%</em><span>Security</span></div>
+</div></article>
+
+<article class="panel"><h3>Executive Alerts</h3><div class="alerts">
+<div class="alert"><i class="dot amber"></i><div><strong>Bed occupancy above preferred threshold</strong><div class="sub">Enhanced discharge planning recommended.</div></div></div>
+<div class="alert"><i class="dot amber"></i><div><strong>Three workforce shifts open</strong><div class="sub">Rostering review required.</div></div></div>
+<div class="alert"><i class="dot green"></i><div><strong>No critical security incidents</strong><div class="sub">Enterprise systems operating normally.</div></div></div>
+</div></article>
+</section>
+<div class="footer-note">Select any KPI card or left-hand menu item to open a detailed non-clinical enterprise dashboard.</div>
+</main></div><script src="assets/js/app.js"></script></body></html>
